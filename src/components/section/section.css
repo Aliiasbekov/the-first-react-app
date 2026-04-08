@@ -1,0 +1,88 @@
+section{
+    margin-top: 10px;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 15px;
+}
+header a{
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+}
+header a:hover{
+    text-decoration: underline;
+}
+.avatar-of-mail{
+    width: 24px;
+}
+.avatar-of-mail:hover{
+    background-color: rgba(205, 200, 200, 0.14);
+}
+main{
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+main a img{
+    width: 272px;
+    margin-bottom: 20px;
+    height: auto;
+}
+.google-search{
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.google-search input{
+    background-image: url("/public/search.svg");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    width: 100%;
+    padding: 14px 30px;
+    border-radius: 30px;
+    background-color: transparent;
+    border: 1px solid #dfe1e5;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.2);
+    outline: none;
+    transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+.google-search .ai-mode-button {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 12px;
+    background-color: #fdf0ed;
+    border: none;
+    border-radius: 18px;
+    color: #000000;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background-color 300ms;
+}
+.google-search  input:focus + .ai-mode-button {
+    display: flex;
+}
+.google-search :focus-within .ai-mode-button {
+    display: flex;
+}
+.ai-mode-button:hover {
+    background-color: #f8e2dc;
+}
+
+.ai-mode-button svg {
+    flex-shrink: 0;
+}

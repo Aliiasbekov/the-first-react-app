@@ -1,0 +1,227 @@
+.header_container{
+    margin-top: 1vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header_arrows .nav-btn,
+.reload-btn,
+.header_container > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    transition: background-color 300ms;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    text-decoration: none;
+}
+
+.header_arrows{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.header_arrows img{
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    border-radius: 50%;
+    transition-duration: 300ms;
+}
+
+.header_arrows .nav-btn:hover,
+.reload-btn:hover,
+.header_container > a:hover {
+    background-color: rgba(115, 115, 129, 0.1);
+}
+
+.header_input{
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center
+}
+.header_input input{
+    width: 100%;
+    padding: 10px 120px 10px 15px;
+    font-size: 14px;
+    outline: none;
+    border-radius: 30px;
+    background-color: rgba(115, 115, 129, 0.1);
+    border-style: none;
+}
+.header_input input:hover {
+    background-color: rgba(115, 115, 129, 0.2);
+}
+.header_input input:focus{
+    border: 1px solid black;
+    background-color: white;
+}
+.ai-mode-button {
+    display: none;
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background-color: #fdf0ed;
+    border: none;
+    border-radius: 18px;
+    color: #3c2a25;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background-color 300ms;
+}
+.header_input input:focus + .ai-mode-button {
+    display: flex;
+}
+.header_input:focus-within .ai-mode-button {
+    display: flex;
+}
+.ai-mode-button:hover {
+    background-color: #f8e2dc;
+}
+.ai-mode-button svg {
+    flex-shrink: 0;
+}
+.hr{
+    font-size: 1.2rem;
+}
+.dots-wrapper {
+    position: relative;
+}
+
+.dots-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 300ms;
+}
+
+.dots-btn:hover {
+    background-color: rgba(115, 115, 129, 0.1);
+}
+
+.dots-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    right: 0;
+    top: 42px;
+    width: 280px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+    padding: 8px 0;
+    z-index: 1000;
+    animation: fadeIn 150ms ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.dropdown-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    background-color: #fdf0ed;
+    margin: 4px 8px;
+    border-radius: 10px;
+}
+
+.dropdown-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dropdown-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.dropdown-status {
+    font-size: 12px;
+    color: #e07050;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background-color: rgba(115, 115, 129, 0.15);
+    margin: 6px 0;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 9px 16px;
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 200ms;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(115, 115, 129, 0.08);
+}
+
+.dropdown-zoom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.zoom-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.zoom-controls button {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid rgba(115,115,129,0.3);
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 200ms;
+}
+
+.zoom-controls button:hover {
+    background-color: rgba(115, 115, 129, 0.1);
+}

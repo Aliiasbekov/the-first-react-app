@@ -1,0 +1,18 @@
+*, *::before, *::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Times New Roman", Arial, sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    width: 99vw;
+    overflow-x: hidden;
+}
+a, a:active{
+    text-decoration: none;
+    color: black;
+}
+
+
